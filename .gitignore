@@ -1,0 +1,31 @@
+# Virtual environments
+fa_env/
+fastapi_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Model weights
+*.onnx
+*.pt
+*.pth
